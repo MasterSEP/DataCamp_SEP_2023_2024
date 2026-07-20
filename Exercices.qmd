@@ -63,15 +63,18 @@ On cherche la probabilité conditionnelle $P(Fe|Lu)$.
 
 D'après la formule des probabilités totales, on a : $P(Fe|Lu) \cdot P(Lu) = P(Lu|Fe) \cdot P(Fe)$ avec $P(Lu) = P(Lu|Fe) \cdot P(Fe) + P(Lu|H) \cdot P(H)$.
 
-Application numérique : $P(Lu) = 0.4$, donc $P(Fe|Lu) = \frac{P(Lu|Fe) \cdot P(Fe) \cdot P(Lu)}{P(Lu)} = 0.5$.
+Application numérique : $P(Lu) = 0.4$, donc $P(Fe|Lu) = \frac{P(Lu|Fe) \cdot P(Fe)}{P(Lu)} = 0.5$.
 
 </details>
 
 ## Exercice 2
 
 Dans une entreprise deux ateliers fabriquent les mêmes pièces. L'atelier 1 fabrique en une journée deux fois plus de pièces que l'atelier 2. Le pourcentage de pièces défectueuses est 3% pour l'atelier 1 et 4% pour l'atelier 2. On prélève une pièce au hasard dans l'ensemble de la production d'une journée.\
-Déterminer :\
-- la probabilité que cette pièce provienne de l'atelier 1 ; - la probabilité que cette pièce provienne de l'atelier 1 et est défectueuse ; - la probabilité que cette pièce provienne de l'atelier 1 sachant qu'elle est défectueuse.
+Déterminer :
+
+- la probabilité que cette pièce provienne de l'atelier 1 ; 
+- la probabilité que cette pièce provienne de l'atelier 1 et est défectueuse ; 
+- la probabilité que cette pièce provienne de l'atelier 1 sachant qu'elle est défectueuse.
 
 <details>
 
@@ -81,9 +84,9 @@ Notons $A$ l'événement "la pièce provient de l'atelier 1", $B$ l'événement 
 
 L'énoncé nous dit que les $\frac{2}{3}$ des pièces produites proviennent de l'atelier 1. Donc $P(A)=\frac{2}{3}$.
 
-On cherche $P(A \cap D) = P_A(D) \cdot P(A) = 0.03 \times 2/3 = 0.02$. De même, on démontre que $P(B \cap D) = 0.175$ et donc que $P(D) = P(A \cap D) + P(B \cap D) = 0.15$.
+On cherche $P(A \cap D) = P_A(D) \cdot P(A) = 0.03 \times 2/3 = 2/100$. De même, on démontre que $P(B \cap D) = 4/300$ et donc que $P(D) = P(A \cap D) + P(B \cap D) = 1/30 = 0.0333$ arrondie à 3 chiffres significatifs.
 
-Ainsi, on a $P_D(A) = \frac{P(A \cap D)}{P(D)} = 0.133$
+Ainsi, on a $P_D(A) = \frac{P(A \cap D)}{P(D)} = 0.6$.
 
 </details>
 
@@ -91,15 +94,14 @@ Ainsi, on a $P_D(A) = \frac{P(A \cap D)}{P(D)} = 0.133$
 
 Soit $F$ la fonction définie par :
 
-$$
-f(x) = \begin{cases} 
-0 & \text{si } x < 0 \\
+$$F(x) = \begin{cases} 
+0 & \text{si } x < -1 \\
 0,29 & \text{si } -1 \leq x \leq 1 \\
 0,37 & \text{si } 1 \leq x \leq 7 \\
 0,69 & \text{si } 7 \leq x \leq 11 \\
 1 & \text{si } x \geq 11 
-\end{cases}
-$$ 1) Vérifiez que $F(x)$ est une fonction de répartition en vérifiant les conditions requises pour une fonction de répartition.
+\end{cases}$$
+ 1) Vérifiez que $F(x)$ est une fonction de répartition en vérifiant les conditions requises pour une fonction de répartition.
 
 2)  Soit $X$ la variable aléatoire admettant $F$ pour fonction de répartition ; quelle est la loi de $X$ ?
 
@@ -111,8 +113,7 @@ $$ 1) Vérifiez que $F(x)$ est une fonction de répartition en vérifiant les co
 
 2)  
 
-$$
-\begin{array}{|c|c|}
+$$\begin{array}{|c|c|}
 \hline
 x \in X(\Omega) & P(X = x) \\
 \hline
@@ -121,8 +122,7 @@ x \in X(\Omega) & P(X = x) \\
 7 & 0.32 \\
 11 & 0.31 \\
 \hline
-\end{array}
-$$
+\end{array}$$
 
 </details>
 
@@ -140,13 +140,13 @@ $E((1+X)^{-1}) = \sum_{k=0}^{\infty} \frac{1}{1+k} \cdot e^{-\lambda} \cdot \fra
 
 ## Exercice 5
 
-Montrer que $\text{Var}(X) = E(X^2) - 2(E(X))^2$.
+Montrer que $\text{Var}(X) = E(X^2) - (E(X))^2$.
 
 <details>
 
 <summary>Cliquez pour afficher le corrigé</summary>
 
-\$ \text{Var}(X) = E\[(X-E(X))\^2\] = E(X\^2 - 2 E(X)X + (E(X))\^2) = E(X\^2) - 2 E(X)E(X) + (E(X))\^2 = E(X\^2) - 2(E(X))\^2 \$
+$\text{Var}(X) = E[(X-E(X))^2] = E(X^2 - 2 E(X)X + (E(X))^2) = E(X^2) - 2 E(X)E(X) + (E(X))^2 = E(X^2) - (E(X))^2$.
 
 </details>
 
@@ -154,16 +154,20 @@ Montrer que $\text{Var}(X) = E(X^2) - 2(E(X))^2$.
 
 Le nombre $X$ de kg de tomates récoltés dans un jardin en une semaine est une variable aléatoire dont la loi de probabilité est la suivante :
 
+$$
+\mathbb{P}(X=0) = 0,1 \ ; \quad \mathbb{P}(X = 1) = 0,5 \ ; \quad \mathbb{P}(X=2) = 0,3 \ ; \quad \mathbb{P}(X = 3) = 0,1. 
+$$
+
 1)  Quelle est l'espérance mathématique de $X$ et quelle est sa variance ?
 
-2)  Pendant les six semaines de la saison de récolte, la distribution de probabilité ne varie pas. Calculer l'espérance mathématique et la variance de la variable aléatoire $Y$ donnant la récolte totale en kg durant les six semaines.
+2)  Pendant les six semaines de la saison de récolte, la distribution de probabilité ne varie pas. On suppose en outre que les quantités récoltées quotidiennement sont indépendantes. Calculer l'espérance mathématique et la variance de la variable aléatoire $Y$ donnant la récolte totale en kg durant les six semaines.
 
 <details>
 
 <summary>Cliquez pour afficher le corrigé</summary>
 
-1)  $E(X) = 0 \times 0.1 + 1 \times 0.5 + 2 \times 0.3 + 3 \times 0.1 = 1.4$; $E(X^2) = 0^2 \times 0.1 + 1^2 \times 0.5 + 2^2 \times 0.3 + 3^2 \times 0.1 = 2.6$ donc $Var(X) = E(X^2) - (E(X))^2 = 0.64$
+1)  $E(X) = 0 \times 0.1 + 1 \times 0.5 + 2 \times 0.3 + 3 \times 0.1 = 1.4$; $E(X^2) = 0^2 \times 0.1 + 1^2 \times 0.5 + 2^2 \times 0.3 + 3^2 \times 0.1 = 2.6$ donc $\textrm{Var}(X) = E(X^2) - (E(X))^2 = 0.64$.
 
-2)  $Y$ étant la somme de 6 variables aléatoires i.i.d., on a : $E(Y) = 6E(X) = 8.4$ et $Var(Y) = 6$ et $Var(X) = 3.84$
+2)  $Y$ étant la somme de 6 variables aléatoires i.i.d., on a : $E(Y) = 6E(X) = 8.4$ et $\textrm{Var}(Y) = 6\times \textrm{Var}(X) = 3.84$.
 
 </details>
