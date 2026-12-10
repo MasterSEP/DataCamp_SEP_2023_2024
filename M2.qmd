@@ -1,0 +1,153 @@
+---
+title: "Master 2"
+aliases:
+  - M2SEP.html
+---
+
+::: callout-tip
+Le M2 est commun aux parcours Maths (MA) et Éco (APE). Pour chaque module : prérequis, ce qu'on va voir, exercices et quiz.
+:::
+
+## Méthodes d'évaluation économique quantitative
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Gestion des risques
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Écosystèmes des données massives – Sécurisation des procédés
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Data Mining 2
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Outils big data
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Innovation digitale et transition écologique
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Apprentissage non supervisé
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Apprentissage supervisé – Deep Learning
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Traitement du langage naturel (NLP)
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Séries temporelles et économétrie de panel – SAS – Management de projets digitaux
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## English for Statistics II
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Implication dans la vie étudiante, projet terrain ou de recherche – Débats et conférences – Recherche de stage et d'emploi
+
+*Semestre 3*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz

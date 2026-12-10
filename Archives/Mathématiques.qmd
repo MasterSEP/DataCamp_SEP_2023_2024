@@ -3,7 +3,7 @@ title: "Prérequis des mathématiques"
 editor: visual
 ---
 
-## Fondements de Probabilité ![](images/d%C3%A9.png){width="42"}
+## Fondements de Probabilité ![](../images/d%C3%A9.png){width="42"}
 
 ### Quelques définitions
 
@@ -95,7 +95,7 @@ Nous les appelons ***des Boréliens***.
 
 Soient A et B deux événements. Les propriétés suivantes sont toujours vraies:
 
-![](images/math.png){fig-align="center"}
+![](../images/math.png){fig-align="center"}
 
 1.  $P(\bar{A})\ =\ 1\ -\ P(A)$
 
@@ -107,7 +107,7 @@ Soient A et B deux événements. Les propriétés suivantes sont toujours vraies
 
 5.  $P(A\ \cup\ B)\  =\ P(A)\ +\ P(B)\ -\ P(A\ \cap\ B)$
 
-![](images/math3.png){fig-align="center"}
+![](../images/math3.png){fig-align="center"}
 
 De plus, Considérant une suite $(A_n)_n$ d'événements. On a alors :
 
@@ -127,7 +127,7 @@ $$
 
 *Et si :*
 
-![](images/math2.png){fig-align="center" width="240"}
+![](../images/math2.png){fig-align="center" width="240"}
 
 $$
 \bigcup\limits_{k=1}^{n} A_{k}\ =\ \Omega
@@ -259,7 +259,7 @@ $$
 \lim_{x\to-\infty} F_x(x)\ =\ 0\\\lim_{x\to\infty} F_x(x)\ =\ 1
 $$
 
-![](images/math6.png){fig-align="center" width="347"}
+![](../images/math6.png){fig-align="center" width="347"}
 
 **Cas discret** **Cas continu**
 
@@ -273,7 +273,7 @@ $$
 P(X=K)\ =\ P(X\leq K)\ -\ P(X\leq K-1)\ =\ P_K
 $$
 
-![](images/math5.png){fig-align="center"}
+![](../images/math5.png){fig-align="center"}
 
 **Cas continu : densité de probabilité**
 
@@ -478,11 +478,11 @@ $$
 
 ***Lois discètes***
 
-![](images/Lois_discr%C3%A8tes-01.png){fig-align="center"}
+![](../images/Lois_discr%C3%A8tes-01.png){fig-align="center"}
 
 ***Lois absolument continues***
 
-![](images/Lois_continues.png){fig-align="center"}
+![](../images/Lois_continues.png){fig-align="center"}
 
 ***Théorème de Fisher :***
 
@@ -601,7 +601,7 @@ En résumé, si la dérivée première s'annulle en $\theta = \widehat{\theta}$ 
 
 Un intervalle de confiance permet d'avoir une idée de la marge d'erreur de l'échantillon représentatif sélectionné. En estimant cette marge d'erreur, on est donc en mesure de faire une estimation assez précise de ce qu'aurait été le résultat réel.
 
-![](images/confiance.png){fig-align="center" width="675" height="394"}
+![](../images/confiance.png){fig-align="center" width="675" height="394"}
 
 ### Test d'hypothèses
 
@@ -655,7 +655,7 @@ Chaque erreur entraine un risque qui lui correspond :
 
 Le tableau suivant résume l'ensemble des couples (décisions/réalités) possibles :
 
-![](images/tableau.png){fig-align="center"}
+![](../images/tableau.png){fig-align="center"}
 
 La quantité $\beta$ est une probabilité de bonne décision appelée puissance du test.
 
@@ -709,7 +709,7 @@ Dans le cadre d'un modèle linéaire OLS, on doit retrouver 3 hypothèses struct
 
 ### Décomposition de la variance
 
-![](images/Capture%20d%E2%80%99%C3%A9cran%202023-01-21%20124938.png){fig-align="center" width="439"}
+![](../images/Capture%20d%E2%80%99%C3%A9cran%202023-01-21%20124938.png){fig-align="center" width="439"}
 
 L'équation d'analyse de la variance est : SCT = SCE + SCR, cela veut dire que la somme des carrées totale = somme des carrées expliquée + la somme des carrées résiduelle.
 

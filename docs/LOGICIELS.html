@@ -1,24 +1,65 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.33">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>DATA Camp Logiciels – SEP Guide</title>
+<title>Logiciels – Data Camp SEP 2026-2027</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -36,10 +77,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0fa0655eea4162cec4d806086c5c5ea7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1cbc883bd4ce79abf171c35b5eb6977d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -54,19 +95,20 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -80,11 +122,11 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">SEP Guide</span>
+    <span class="navbar-title">Data Camp SEP 2026-2027</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Recherche"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Basculer la navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -94,75 +136,63 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Accueil</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./M1SEP.html"> 
-<span class="menu-text">M1 SEP</span></a>
+    <a class="nav-link" href="./M1.html"> 
+<span class="menu-text">M1</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./M2SEP.html"> 
-<span class="menu-text">M2 SEP</span></a>
+    <a class="nav-link" href="./M2.html"> 
+<span class="menu-text">M2</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./Exercices.html"> 
-<span class="menu-text">Exercices</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./Quizz.html"> 
-<span class="menu-text">Quizz</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./LOGICIELS.html" aria-current="page"> 
+    <a class="nav-link active" href="./Logiciels.html" aria-current="page"> 
 <span class="menu-text">Logiciels</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./Archives/index.html"> 
+<span class="menu-text">Archives</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
-  <div class="quarto-reader-toggle-btn">
-  <i class="bi"></i>
-  </div>
-</a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
+    <h2 id="toc-title">Sur cette page</h2>
    
   <ul>
-  <li><a href="#présentation" id="toc-présentation" class="nav-link active" data-scroll-target="#présentation">Présentation</a></li>
-  <li><a href="#logiciels" id="toc-logiciels" class="nav-link" data-scroll-target="#logiciels">Logiciels</a>
-  <ul class="collapse">
-  <li><a href="#rstudio" id="toc-rstudio" class="nav-link" data-scroll-target="#rstudio">RStudio</a></li>
-  <li><a href="#anaconda" id="toc-anaconda" class="nav-link" data-scroll-target="#anaconda">Anaconda</a></li>
-  <li><a href="#excel" id="toc-excel" class="nav-link" data-scroll-target="#excel">Excel</a></li>
-  <li><a href="#github-desktop" id="toc-github-desktop" class="nav-link" data-scroll-target="#github-desktop">Github Desktop</a></li>
-  <li><a href="#qgis" id="toc-qgis" class="nav-link" data-scroll-target="#qgis">QGIS</a></li>
-  <li><a href="#gephi" id="toc-gephi" class="nav-link" data-scroll-target="#gephi">Gephi</a></li>
-  <li><a href="#powerbi" id="toc-powerbi" class="nav-link" data-scroll-target="#powerbi">PowerBI</a></li>
-  <li><a href="#spss" id="toc-spss" class="nav-link" data-scroll-target="#spss">SPSS</a></li>
-  <li><a href="#veracrypt" id="toc-veracrypt" class="nav-link" data-scroll-target="#veracrypt">Veracrypt</a></li>
-  <li><a href="#zotero" id="toc-zotero" class="nav-link" data-scroll-target="#zotero">Zotero</a></li>
-  <li><a href="#obs-studio" id="toc-obs-studio" class="nav-link" data-scroll-target="#obs-studio">OBS Studio</a></li>
-  </ul></li>
+  <li><a href="#r-et-rstudio" id="toc-r-et-rstudio" class="nav-link active" data-scroll-target="#r-et-rstudio">R et RStudio</a></li>
+  <li><a href="#python" id="toc-python" class="nav-link" data-scroll-target="#python">Python</a></li>
+  <li><a href="#git" id="toc-git" class="nav-link" data-scroll-target="#git">Git</a></li>
+  <li><a href="#excel-et-vba" id="toc-excel-et-vba" class="nav-link" data-scroll-target="#excel-et-vba">Excel et VBA</a></li>
+  <li><a href="#sas" id="toc-sas" class="nav-link" data-scroll-target="#sas">SAS</a></li>
+  <li><a href="#dbeaver" id="toc-dbeaver" class="nav-link" data-scroll-target="#dbeaver">DBeaver</a></li>
+  <li><a href="#power-bi" id="toc-power-bi" class="nav-link" data-scroll-target="#power-bi">Power BI</a></li>
+  <li><a href="#gnu-octave" id="toc-gnu-octave" class="nav-link" data-scroll-target="#gnu-octave">GNU Octave</a></li>
+  <li><a href="#docker" id="toc-docker" class="nav-link" data-scroll-target="#docker">Docker</a></li>
+  <li><a href="#vs-code" id="toc-vs-code" class="nav-link" data-scroll-target="#vs-code">VS Code</a></li>
   </ul>
-<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="LOGICIELS.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+</nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">DATA Camp Logiciels</h1>
+<h1 class="title">Logiciels</h1>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta">
 
     
   
@@ -174,84 +204,382 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="présentation" class="level1">
-<h1>Présentation</h1>
-<p>Dans le cadre de notre parcours SEP (Master pour l’Évaluation et la Prévision), l’utilisation de logiciels joue un rôle central dans notre formation. Ces outils informatiques, soigneusement sélectionnés pour répondre aux besoins variés de la recherche, de l’analyse de données et de la visualisation, contribuent à renforcer notre expertise dans le domaine. Dans ce document, nous allons vous présenter un éventail de logiciels essentiels tout au long de votre formation, des langages de programmation en passant par des logiciels utiles au bon déroulement. Nous expliquerons également comment les installer, en fournissant des liens directs pour faciliter la mise en place de ces outils incontournables. Que vous soyez un étudiant débutant ou un professionnel expérimenté, ce guide vous sera précieux pour tirer le meilleur parti de ces logiciels au cours de votre parcours SEP.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Astuce
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Tous ces logiciels sont utilisés en M1 et en M2. Installez-les avant la rentrée, et faites le test <strong>« Ça marche ? »</strong> pour chacun : cela évite les mauvaises surprises au premier TP.</p>
+</div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Logiciel</th>
+<th>À quoi il sert</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R et RStudio</td>
+<td>Statistique, data mining, graphiques</td>
+</tr>
+<tr class="even">
+<td>Python</td>
+<td>Data science, apprentissage, NLP</td>
+</tr>
+<tr class="odd">
+<td>Git</td>
+<td>Versions du code, projets en groupe</td>
+</tr>
+<tr class="even">
+<td>Excel et VBA</td>
+<td>Tableurs, automatisation</td>
+</tr>
+<tr class="odd">
+<td>SAS</td>
+<td>Modèles linéaires, économétrie</td>
+</tr>
+<tr class="even">
+<td>DBeaver</td>
+<td>Bases de données, requêtes SQL</td>
+</tr>
+<tr class="odd">
+<td>Power BI</td>
+<td>Tableaux de bord, visualisation</td>
+</tr>
+<tr class="even">
+<td>GNU Octave</td>
+<td>Calcul numérique, optimisation</td>
+</tr>
+<tr class="odd">
+<td>Docker</td>
+<td>Lancer des applications dans des conteneurs</td>
+</tr>
+<tr class="even">
+<td>VS Code</td>
+<td>Éditeur de code</td>
+</tr>
+</tbody>
+</table>
+<section id="r-et-rstudio" class="level2">
+<h2 class="anchored" data-anchor-id="r-et-rstudio">R et RStudio</h2>
+<p>R fait les calculs ; RStudio est la fenêtre dans laquelle vous écrivez et lancez votre code. Installez R <strong>d’abord</strong>, RStudio <strong>ensuite</strong>.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Windows</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">macOS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">Linux</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<ol type="1">
+<li>Télécharger R sur <a href="https://cran.r-project.org">cran.r-project.org</a> (lien <em>Download R for Windows</em>, puis <em>base</em>), et lancer le fichier.</li>
+<li>Sur le même site, installer <strong>Rtools</strong> dans la version qui correspond à votre R : il permet d’installer certains packages.</li>
+<li>Télécharger et installer <strong>RStudio Desktop</strong> : <a href="https://posit.co/download/rstudio-desktop/">posit.co/download/rstudio-desktop</a>.</li>
+</ol>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<ol type="1">
+<li>Sur <a href="https://cran.r-project.org">cran.r-project.org</a>, prendre le fichier <code>.pkg</code> adapté à votre processeur (Apple Silicon pour les Mac M1, M2, M3 ; Intel pour les plus anciens).</li>
+<li>Télécharger et installer <strong>RStudio Desktop</strong> : <a href="https://posit.co/download/rstudio-desktop/">posit.co/download/rstudio-desktop</a>.</li>
+</ol>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<ol type="1">
+<li>Installer R depuis le gestionnaire de paquets de votre distribution (la marche à suivre est sur le CRAN).</li>
+<li>Télécharger et installer <strong>RStudio Desktop</strong> : <a href="https://posit.co/download/rstudio-desktop/">posit.co/download/rstudio-desktop</a>.</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ouvrez RStudio et tapez dans la console :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>R.version.string</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(cars)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Vous devez voir votre version de R, puis un petit tableau de statistiques.</p>
+</div>
+</div>
 </section>
-<section id="logiciels" class="level1">
-<h1>Logiciels</h1>
-<section id="rstudio" class="level2">
-<h2 class="anchored" data-anchor-id="rstudio">RStudio</h2>
-<p>RStudio est un logiciel convivial spécialement conçu pour la programmation en R, un langage de statistiques. Il offre un environnement complet pour l’analyse de données, la création de graphiques et la génération de rapports, facilitant ainsi la manipulation des données.</p>
-<p>RStudio propose une version gratuite appelée RStudio Desktop. Il faut au préalable installer R puis RStudio Deskop.</p>
-<p></p>
+<section id="python" class="level2">
+<h2 class="anchored" data-anchor-id="python">Python</h2>
+<p>Le plus simple est <strong>Anaconda</strong> : il installe Python avec les bibliothèques de data science (pandas, numpy, scikit-learn) et <strong>Jupyter Notebook</strong>, où l’on écrit le code par petits blocs.</p>
+<ol type="1">
+<li>Télécharger Anaconda sur <a href="https://www.anaconda.com/download">anaconda.com/download</a> (Windows, macOS ou Linux).</li>
+<li>Installer en gardant les options proposées.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Lancez <strong>Jupyter Notebook</strong> depuis Anaconda Navigator, créez un notebook et exécutez :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>pd.__version__</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Un numéro de version doit s’afficher, sans message d’erreur.</p>
+</div>
+</div>
 </section>
-<section id="anaconda" class="level2">
-<h2 class="anchored" data-anchor-id="anaconda">Anaconda</h2>
-<p>Anaconda est une plateforme tout-en-un pour Python, un langage de programmation. Il simplifie l’installation et la gestion de packages Python, tandis que Jupyter Notebook permet de créer des documents interactifs, et Spyder est un environnement de développement Python.</p>
-<p>Anaconda offre une documentation complète pour l’installation. Vous pouvez vous rendre sur le site officiel d’Anaconda. Choisissez la version appropriée pour votre système d’exploitation (Windows, macOS, ou Linux) et suivez les instructions fournies.</p>
-<p></p>
+<section id="git" class="level2">
+<h2 class="anchored" data-anchor-id="git">Git</h2>
+<p>Git garde toutes les versions de votre code et permet de travailler à plusieurs sans écraser le travail des autres. Les projets du Master sont hébergés sur le <a href="https://gitlab-mi.univ-reims.fr">GitLab de l’URCA</a> : connectez-vous une première fois avec vos identifiants de l’université.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Windows</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">macOS et Linux</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<ol type="1">
+<li>Installer d’abord un éditeur de texte simple, par exemple <strong>Notepad++</strong> : <a href="https://notepad-plus-plus.org/downloads/">notepad-plus-plus.org</a>.</li>
+<li>Installer Git depuis <a href="https://git-scm.com/downloads">git-scm.com/downloads</a>. Quand l’installateur demande l’éditeur par défaut, choisir Notepad++. Le terminal <strong>Git Bash</strong> est installé en même temps.</li>
+<li>Dans RStudio : <strong>Tools › Global Options › Terminal</strong>, puis choisir <strong>Git Bash</strong> pour les nouveaux terminaux.</li>
+</ol>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<ol type="1">
+<li>Installer Git depuis <a href="https://git-scm.com/downloads">git-scm.com/downloads</a>. Le Terminal habituel suffit, pas besoin de Git Bash.</li>
+<li>Choisir un éditeur simple pour Git :</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> core.editor <span class="st">"nano"</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+<p>Ensuite, quel que soit votre système, présentez-vous à Git (une seule fois) :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> user.name <span class="st">"Prénom Nom"</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> user.email <span class="st">"prenom.nom@etudiant.univ-reims.fr"</span></span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> user.name</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Vous devez voir un numéro de version, puis votre nom.</p>
+</div>
+</div>
 </section>
-<section id="excel" class="level2">
-<h2 class="anchored" data-anchor-id="excel">Excel</h2>
-<p>Microsoft Excel est un tableur qui vous aide à organiser, analyser et visualiser des données. Il est couramment utilisé pour effectuer des calculs, créer des graphiques et des tableaux, et est adapté à de nombreuses tâches liées aux chiffres. Vous l’utiliserez également pour les macros.</p>
-<p>Microsoft Excel est généralement installé avec la suite Microsoft Office. Suivez les instructions de Microsoft pour installer Office, puis Excel sera inclus.</p>
-<p></p>
-<p>Avec votre adresse étudiante vous devriez avoir un accès gratuit.</p>
+<section id="excel-et-vba" class="level2">
+<h2 class="anchored" data-anchor-id="excel-et-vba">Excel et VBA</h2>
+<ul>
+<li><strong>Windows et macOS</strong> : installer Microsoft 365 depuis <a href="https://www.office.com">office.com</a>.</li>
+<li><strong>Linux</strong> : utiliser Excel en ligne sur <a href="https://www.office.com">office.com</a>. Attention, les macros VBA n’y fonctionnent pas.</li>
+</ul>
+<p>Pour écrire des macros, affichez l’onglet <strong>Développeur</strong> : <em>Fichier › Options › Personnaliser le ruban</em>, puis cochez <em>Développeur</em>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>L’onglet <strong>Développeur</strong> apparaît dans le ruban, et le bouton <em>Visual Basic</em> ouvre l’éditeur de macros.</p>
+</div>
+</div>
 </section>
-<section id="github-desktop" class="level2">
-<h2 class="anchored" data-anchor-id="github-desktop">Github Desktop</h2>
-<p>Github Desktop est un outil simple qui simplifie la gestion des versions de code sur la plateforme de développement GitHub/GitLab. Il vous permet de collaborer efficacement sur des projets informatiques.</p>
-<p>Pour GitHub Desktop, rendez-vous sur la page officielle de GitHub Desktop et téléchargez la version appropriée pour votre système d’exploitation. Ils fournissent également des guides d’installation détaillés.</p>
-<p></p>
+<section id="sas" class="level2">
+<h2 class="anchored" data-anchor-id="sas">SAS</h2>
+<p>SAS s’utilise en ligne, gratuitement, avec <strong>SAS OnDemand for Academics</strong> : rien à installer.</p>
+<ol type="1">
+<li>Créer un compte sur <a href="https://welcome.oda.sas.com">welcome.oda.sas.com</a> avec votre adresse universitaire.</li>
+<li>Se connecter et ouvrir <strong>SAS Studio</strong>.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Dans SAS Studio, exécutez :</p>
+<pre class="sas"><code>proc print data=sashelp.class;
+run;</code></pre>
+<p>Un tableau de 19 élèves doit s’afficher.</p>
+</div>
+</div>
 </section>
-<section id="qgis" class="level2">
-<h2 class="anchored" data-anchor-id="qgis">QGIS</h2>
-<p>QGIS est un logiciel de cartographie qui vous permet de créer des cartes, d’analyser des données géospatiales et de visualiser des informations géographiques de manière interactive.</p>
-<p>Pour installer QGIS, vous pouvez visiter le site officiel de QGIS. Choisissez la version correspondant à votre système d’exploitation, puis suivez les instructions d’installation.</p>
-<p></p>
+<section id="dbeaver" class="level2">
+<h2 class="anchored" data-anchor-id="dbeaver">DBeaver</h2>
+<p>DBeaver permet d’ouvrir une base de données et d’y écrire des requêtes SQL. Prenez la version gratuite <strong>Community</strong> sur <a href="https://dbeaver.io/download/">dbeaver.io/download</a>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><em>Base de données › Nouvelle connexion › SQLite</em>, créez une base vide, puis exécutez <code>SELECT 1 + 1;</code>. Le résultat doit être 2.</p>
+</div>
+</div>
 </section>
-<section id="gephi" class="level2">
-<h2 class="anchored" data-anchor-id="gephi">Gephi</h2>
-<p>Gephi est un logiciel de visualisation de réseaux qui vous aide à représenter graphiquement des données relationnelles. Il est largement utilisé pour explorer des structures de réseaux complexes.</p>
-<p>Gephi est disponible en téléchargement sur le site officiel de Gephi. Vous y trouverez des guides d’installation pour les différentes plateformes.</p>
-<p></p>
+<section id="power-bi" class="level2">
+<h2 class="anchored" data-anchor-id="power-bi">Power BI</h2>
+<ul>
+<li><strong>Windows</strong> : installer <strong>Power BI Desktop</strong> (gratuit, sur le site de Microsoft ou dans le Microsoft Store).</li>
+<li><strong>macOS et Linux</strong> : pas de version à installer. Utilisez la version en ligne <a href="https://app.powerbi.com">app.powerbi.com</a> avec votre compte universitaire. Elle offre moins de fonctions.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ouvrez Power BI, importez un petit fichier Excel et créez un graphique en barres.</p>
+</div>
+</div>
 </section>
-<section id="powerbi" class="level2">
-<h2 class="anchored" data-anchor-id="powerbi">PowerBI</h2>
-<p>Power BI est un outil de business intelligence de Microsoft qui vous permet de créer des tableaux de bord interactifs et des rapports à partir de données, facilitant ainsi la prise de décisions basée sur les informations.</p>
-<p>Power BI Desktop est disponible sur le site de Microsoft. Rendez-vous sur la page de téléchargement pour obtenir le logiciel et suivez les instructions.</p>
-<p></p>
+<section id="gnu-octave" class="level2">
+<h2 class="anchored" data-anchor-id="gnu-octave">GNU Octave</h2>
+<p>Octave est un logiciel libre de calcul numérique, très proche de Matlab.</p>
+<ul>
+<li><strong>À installer</strong> : <a href="https://octave.org/download">octave.org/download</a>.</li>
+<li><strong>Ou sans installation</strong> : <a href="https://octave-online.net">octave-online.net</a>, dans le navigateur.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode octave code-with-copy"><code class="sourceCode octave"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>A <span class="op">=</span> [<span class="fl">2</span> <span class="fl">0</span><span class="op">;</span> <span class="fl">0</span> <span class="fl">4</span>]<span class="op">;</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">eig</span>(A)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Les valeurs propres 2 et 4 doivent s’afficher.</p>
+</div>
+</div>
 </section>
-<section id="spss" class="level2">
-<h2 class="anchored" data-anchor-id="spss">SPSS</h2>
-<p>SPSS est un logiciel d’analyse statistique largement utilisé dans la recherche en sciences sociales. Il simplifie la gestion des données, l’analyse statistique et la création de graphiques.</p>
-<p>IBM SPSS est une solution propriétaire et payante. L’éditeur propose tout de même une période d’essai gratuite, variant de 15 à 30 jours. Cette version est limitée en termes de fonctionnalités. Il faudra pour bénéficier de la solution complète, opter pour la version premium. Cependant, l’enseignant concerné vous accompagnera dans cette démarche.</p>
-<p></p>
+<section id="docker" class="level2">
+<h2 class="anchored" data-anchor-id="docker">Docker</h2>
+<p>Docker fait tourner un logiciel dans une « boîte » (un conteneur) qui contient tout ce dont il a besoin. Ainsi, le même projet fonctionne de la même façon sur tous les ordinateurs.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Windows</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">macOS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">Linux</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<p>Installer <strong>Docker Desktop</strong> : <a href="https://www.docker.com/products/docker-desktop/">docker.com/products/docker-desktop</a>. L’installateur demande d’activer <strong>WSL 2</strong> : acceptez, puis redémarrez.</p>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<p>Installer <strong>Docker Desktop</strong> dans la version adaptée à votre Mac (Apple Silicon ou Intel).</p>
+</div>
+<div id="tabset-3-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-3-tab">
+<p>Installer <strong>Docker Engine</strong> en suivant <a href="https://docs.docker.com/engine/install/">docs.docker.com/engine/install</a>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">docker</span> run hello-world</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Un message « Hello from Docker! » doit s’afficher.</p>
+</div>
+</div>
 </section>
-<section id="veracrypt" class="level2">
-<h2 class="anchored" data-anchor-id="veracrypt">Veracrypt</h2>
-<p>VeraCrypt est un outil de chiffrement de données. Il vous permet de créer des disques virtuels cryptés pour protéger vos données sensibles, garantissant ainsi leur confidentialité.</p>
-<p>Le site officiel de VeraCrypt propose des instructions d’installation détaillées pour chiffrer vos données.</p>
-<p></p>
-</section>
-<section id="zotero" class="level2">
-<h2 class="anchored" data-anchor-id="zotero">Zotero</h2>
-<p>Zotero est un gestionnaire de références bibliographiques qui vous aide à collecter, organiser et citer des sources dans vos travaux de recherche, simplifiant ainsi la gestion de vos références.</p>
-<p>Pour Zotero, visitez le site officiel et suivez les guides d’installation pour votre navigateur et votre système d’exploitation.</p>
-<p></p>
-</section>
-<section id="obs-studio" class="level2">
-<h2 class="anchored" data-anchor-id="obs-studio">OBS Studio</h2>
-<p>OBS Studio est un logiciel d’enregistrement et de diffusion en direct. Il est utilisé pour capturer des vidéos de haute qualité, enregistrer des sessions, et diffuser en direct sur des plateformes.</p>
-<p>Vous pouvez télécharger OBS Studio depuis le site officiel. Ils fournissent des instructions pour l’installation et la configuration.</p>
-<p></p>
+<section id="vs-code" class="level2">
+<h2 class="anchored" data-anchor-id="vs-code">VS Code</h2>
+<ol type="1">
+<li>Installer VS Code : <a href="https://code.visualstudio.com">code.visualstudio.com</a>.</li>
+<li>Dans l’onglet <strong>Extensions</strong> (à gauche), ajouter <strong>Python</strong> et <strong>Jupyter</strong>.</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled" title="Ça marche ?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Ça marche ?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Créez un fichier <code>test.py</code> contenant <code>print("Bonjour")</code> et lancez-le avec le bouton ▶ en haut à droite.</p>
+</div>
+</div>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* Un bleu par page */
+
+  var page = location.pathname.split("/").pop().toLowerCase();
+
+  if (page === "m1.html") document.body.classList.add("page-m1");
+
+  if (page === "m2.html") document.body.classList.add("page-m2");
+
+  if (page === "logiciels.html") document.body.classList.add("page-logiciels");
+
+
+
+  /* Apparition au défilement */
+
+  var elements = document.querySelectorAll("main section.level2 > h2, main .callout, main table, .grid > div");
+
+  var observer = new IntersectionObserver(function (entries) {
+
+    entries.forEach(function (e) {
+
+      if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); }
+
+    });
+
+  }, { threshold: 0.1 });
+
+  elements.forEach(function (el, i) {
+
+    el.classList.add("reveal");
+
+    el.style.transitionDelay = (i % 4) * 0.08 + "s";
+
+    observer.observe(el);
+
+  });
+
+});
+
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -277,12 +605,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copié");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copié");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -303,13 +631,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -656,4 +985,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

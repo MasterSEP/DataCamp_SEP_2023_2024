@@ -1,0 +1,279 @@
+---
+title: "Master 1"
+aliases:
+  - M1SEP.html
+---
+
+::: callout-tip
+Choisissez votre parcours : **Maths (MA)** ou **Éco (APE)**, puis consultez aussi les **modules communs**. Pour chaque module : prérequis, ce qu'on va voir, exercices et quiz.
+:::
+
+# Parcours Maths (MA)
+
+## Probabilités 1
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Optimisation 1
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Introduction aux réseaux de neurones
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Processus stochastiques et méthodes de Monte Carlo
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Inférence statistique 1
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Inférence statistique 2
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+# Parcours Éco (APE)
+
+## Économie des institutions
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Économie du sport
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Économie de la santé et de la protection sociale
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Analyse économique et politiques publiques
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Économie industrielle
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Projets d'économie industrielle
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+# Modules communs (MA et APE)
+
+## Usage collaboratif de R et Python en sciences des données
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Excel – Macro Excel – VBA
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Analyse et visualisation des données – Outils de gestion de projets digitaux
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Implication dans la vie étudiante, projet terrain ou de recherche
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Conférences et débats sur les processus digitaux – English for Statistics I
+
+*Semestre 1*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Modèles linéaires – Statistical Analysis System (SAS)
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Régression en grande dimension : premiers pas vers l'apprentissage
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Structured Query Language (SQL) Server pour la gestion de bases de données
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Management de projets digitaux – RGPD – Sécurisation des données
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz
+
+## Conférences sur les processus digitaux et la société – Méthodologie du mémoire
+
+*Semestre 2*
+
+### Prérequis
+
+### Ce qu'on va voir
+
+### Exercices
+
+### Quiz

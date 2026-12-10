@@ -32,7 +32,7 @@ Une variable statistique est une caractéristique ou une mesure que l'on peut at
 
 ### Tableau du type de variable :
 
-![](images/variables.png){fig-align="center" width="84%"}
+![](../images/variables.png){fig-align="center" width="84%"}
 
 ### Vocabulaire autour de la variable :
 
@@ -48,7 +48,7 @@ Tout l'exercice reside à établir la relation la plus pertinente entre les vari
 Catégorique = Qualitative.\
 Numérique = Quantitative.
 
-![](images/Variables2.png){fig-align="right" width="294"}
+![](../images/Variables2.png){fig-align="right" width="294"}
 
 \newpage
 
@@ -60,7 +60,7 @@ Pour ce faire, j'ai à ma disposition une base de données intitulée "data_immo
 
 Avant tout, je dois avoir ces éléments en tête :
 
-![](images/Exemple1.png){fig-align="center" width="500"}
+![](../images/Exemple1.png){fig-align="center" width="500"}
 
 Ensuite, je peux passer à l'étape suivante.
 
@@ -175,7 +175,7 @@ data_complete <- merge(data_immobilier, data_Localisation, by = "Superficie_m2",
 data_complete = pd.merge(data_immobilier, data_Localisation, on='Superficie_m2', how='outer')
 ```
 
-![](images/merge.png){fig-align="center" width="452"}
+![](../images/merge.png){fig-align="center" width="452"}
 
 ### variables dummys
 
@@ -197,7 +197,7 @@ data_with_dummies = pd.get_dummies(data_complete, columns=['Localisation'], pref
 
 Dans le nouveau dataframe, `data_with_dummies`, chaque ville unique de la colonne `Localisation` originale a été transformée en une nouvelle colonne. Si une observation dans la colonne `Localisation` originale était "Paris", alors la colonne `LocalisationParis` serait marquée avec un `1`, et toutes les autres colonnes de ville seraient marquées avec des `0`.
 
-![](images/dummys.png){width="433"}
+![](../images/dummys.png){width="433"}
 
 Attention aux problémes de multicolinéarité, supprimer une colonne pour une utilisation dans certains modèles.
 
@@ -291,7 +291,7 @@ où :
 Dans ce cas, $b_1, b_2, \dots, b_p$ indiquent l'effet individuel de chaque variable $x_1, x_2, \dots, x_p$ sur la variable $y$, tout en prenant en compte les autres variables. L'objectif de la régression linéaire multiple est d'estimer ces coefficients afin de prédire $y$ à partir des valeurs des $x_i$.
 
 
-![](images/Reg1.png){fig-align="left" width="467"}
+![](../images/Reg1.png){fig-align="left" width="467"}
 
 
 **Méthode des moindres carrés ordinaires :**
@@ -772,7 +772,7 @@ Cet art est basé sur des concepts majeurs :
 -   Les barres horizontales représentent les activités, permettant de suivre l'avancement.\
     Exemple :
 
-![](images/GANTT.png){fig-align="center"}
+![](../images/GANTT.png){fig-align="center"}
 
 [*Source*](https://lequartier.animafac.net/fiches-pratiques/outils-numeriques-structurer-projet-associatif/)
 
@@ -787,7 +787,7 @@ Cet art est basé sur des concepts majeurs :
 
 -   Utilisé pour garantir que chaque étape est maîtrisée et optimisée.
 
-![](images/PCDA.png){fig-align="center" width="500"}
+![](../images/PCDA.png){fig-align="center" width="500"}
 
 [*Source*](https://web.archive.org/web/20210624065640/https://learn.saylor.org/mod/page/view.php?id=21134)
 
@@ -801,7 +801,7 @@ Cet art est basé sur des concepts majeurs :
     -   Zéro délais : Minimiser les retards.
     -   Zéro stocks : Éviter les surplus inutiles.
 
-![](images/5-zeros.png){fig-align="center"}
+![](../images/5-zeros.png){fig-align="center"}
 
 [*Source*](https://stmg.education/les-dicos/dico-management/zero.html)
 

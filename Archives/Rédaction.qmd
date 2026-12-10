@@ -140,7 +140,7 @@ Considérer le graphique créé à l'aide de R. La figure représente la répart
 
 Un graphique se doit d'être lisible et agréable à l'œil. Les couleurs épurées et les axes bien définis permettent une meilleure lecture.
 
-![](images/graphiquee.png){fig-align="center" width="515"}
+![](../images/graphiquee.png){fig-align="center" width="515"}
 
 ### Remarque
 

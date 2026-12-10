@@ -1,0 +1,21 @@
+---
+title: "index"
+format: html
+---
+
+---
+title: "Archives"
+subtitle: "Le Data Camp avant la refonte 2026-2027"
+toc: false
+---
+
+::: callout-warning
+Ces pages ne sont plus mises à jour et peuvent contenir des erreurs.
+:::
+
+- [Ancienne page d'accueil](Accueil.qmd)
+- [M1](M1SEP.qmd)
+- [M2](M2SEP.qmd)
+- [Exercices](Exercices.qmd)
+- [Quiz](Quizz.qmd)
+- [Logiciels](LOGICIELS.qmd)

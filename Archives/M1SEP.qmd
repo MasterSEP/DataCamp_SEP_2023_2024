@@ -160,7 +160,7 @@ La fonction de répartition est définie par : $$F_X(x) = P(X \leqslant x)$$
 
 Pour tout $x$, $0 \leqslant F_X(x) \leqslant 1$, $F_X$ est une fonction croissante. De plus, $\lim_{x \to -\infty} F_X(x) = 0$ et $\lim_{x \to \infty} F_X(x) = 1$
 
-![](images/fonction_repartition.png){width="50%" fig-align="center"}
+![](../images/fonction_repartition.png){width="50%" fig-align="center"}
 
 #### Loi marginale
 
@@ -249,7 +249,7 @@ On dit que $(X_n)$ converge en loi vers $X$ et on note $X_n \xrightarrow{\mathca
 
 On dit que $(X_n)$ converge en moyenne quadratique vers $X$ et on note $X_n \underset{n \rightarrow \infty}{\xrightarrow{m.q.}}X$ si et seulement si : $\mathbb{E}((X_n - X)^2) \rightarrow 0$
 
-![](images/convergence.png){width="50%" fig-align="center"}
+![](../images/convergence.png){width="50%" fig-align="center"}
 
 ### Loi faible des grands nombres
 
@@ -452,7 +452,7 @@ Dans le cadre d'un test d'hypothèse, nous cherchons à faire valoir une hypoth�
 
 On appellera la première (celle dont le rejet à tort sera le plus préjudiciable) « Hypothèse nulle » et la deuxième « Hypothèse alternative ».
 
-![](images/test_hypo.png){width="50%" fig-align="center"}
+![](../images/test_hypo.png){width="50%" fig-align="center"}
 
 Les calculs qui se cachent derrière le choix de l'hypothèse à garder sont compliqués. Mais BONNE NOUVELLE, la machine fera tour à notre place. Il suffit juste de suivre correctement la méthode :
 
@@ -469,7 +469,7 @@ Les intervalles de confiance sont des outils essentiels en statistique pour esti
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.75\textwidth]{images/intervalles_conf.png}
+  \includegraphics[width=0.75\textwidth]{../images/intervalles_conf.png}
 \end{figure}
 
 ## Statistiques descriptives univariées
@@ -502,7 +502,7 @@ Les statistiques descriptives univariées sont essentielles pour résumer et com
 
 ### Macroéconomie
 
-![](images/macroeconomics.png){fig-align="center" width="73"}
+![](../images/macroeconomics.png){fig-align="center" width="73"}
 
 La macroéconomie est l'étude économique d'un système ou de phénomènes à un niveau global de l'économie.
 
@@ -522,7 +522,7 @@ Un bien non économique est un bien qui s'obtient gratuitement, comme l'oxygène
 
 ### Marché
 
-![](images/economie-circulaire.png){fig-align="center" width="73"}
+![](../images/economie-circulaire.png){fig-align="center" width="73"}
 
 "Le marché c'est une institution sociale qui permet l'échange entre l'offre et la demande."
 
@@ -606,7 +606,7 @@ Il existe 4 grands problèmes macroéconomiques :
 
 *"On tient tout d'abord à remercier l'enseignant chercheur (en Philosophie économique, Théories économiques de la justice, Redistribution des revenus, Economie sociale, Economie publique), monsieur **Jean-Sébastien Gharbi** pour cette rubrique d'aide à la dissertation."*
 
-![](images/dissertation.png){fig-align="center" width="320"}
+![](../images/dissertation.png){fig-align="center" width="320"}
 
 On pense souvent que la dissertation en économie est un exercice difficile et qui récompense mal le travail. C'est totalement faux. La dissertation est un exercice dans lequel il est facile d'obtenir la moyenne, et même (avec un peu d'entraînement) d'obtenir systématiquement de très bonnes notes. C'est un exercice relativement facile parce que c'est un exercice en très grande partie formel : tout est une question de méthode.
 
@@ -626,7 +626,7 @@ Si on ne s'intéresse pas à la réponse donnée. C'est tout simplement, parce q
 
 [**Comment on fait une dissertation ?**]{.underline}
 
-![](images/question-02.png){fig-align="center" width="174"}
+![](../images/question-02.png){fig-align="center" width="174"}
 
 ### Analyse du sujet
 

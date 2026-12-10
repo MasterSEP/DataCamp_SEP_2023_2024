@@ -1,0 +1,22 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  /* Un bleu par page */
+  var page = location.pathname.split("/").pop().toLowerCase();
+  if (page === "m1.html") document.body.classList.add("page-m1");
+  if (page === "m2.html") document.body.classList.add("page-m2");
+  if (page === "logiciels.html") document.body.classList.add("page-logiciels");
+
+  /* Apparition au défilement */
+  var elements = document.querySelectorAll("main section.level2 > h2, main .callout, main table, .grid > div");
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  elements.forEach(function (el, i) {
+    el.classList.add("reveal");
+    el.style.transitionDelay = (i % 4) * 0.08 + "s";
+    observer.observe(el);
+  });
+});
+</script>

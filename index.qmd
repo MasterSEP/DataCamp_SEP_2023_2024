@@ -1,13 +1,48 @@
-## Implication dans la vie universitaire
+---
+title: "Data Camp SEP 2026-2027"
+subtitle: "Réviser avant la rentrée en Master SEP"
+toc: false
+---
 
-Le module d'Implication dans la Vie Universitaire, fil rouge de la formation M2 Statistiques pour l'Évaluation et la Prévision, a pour but de montrer comment les étudiants peuvent s'investir dans la vie universitaire ou dans le monde associatif. Il a pour objectif la réalisation d'une mission d'utilité publique, qui va au-delà d'un module de cours classique en matière d'investissement dans un projet collectif et de prise d'initiative.
+## Le Data Camp, c'est quoi ?
 
-Le SEP Guide est un projet réalisé par les étudiants pour les futurs candidats aux master SEP.
+Le Data Camp est un site de révision pour les étudiants qui entrent en M1 ou en M2 du Master SEP (Statistique pour l'Évaluation et la Prévision) à l'Université de Reims. Pour chaque module, il présente les prérequis, ce que vous allez étudier, des exercices corrigés et un quiz.
 
-![](images/ATA%20CAMP.png){fig-align="center"}
+## Par où commencer ?
 
-## Pourquoi un tel document ?
+::: {.grid}
 
-Le Master SEP à la particularité de réunir des étudiants d'origines universitaires diverses car il regroupe des personnes particulièrement formées aux mathématiques avec d'autres qui ont suivi un parcours en économie. À noter également le recrutement ouvert à l'international qui fait que les programmes suivis par les étudiants dépendent également de leur pays de provenance.
+::: {.g-col-12 .g-col-md-4 .carte}
+### J'entre en M1
+Parcours Maths (MA) ou Éco (APE) : tous les modules de l'année.
 
-Le document sur lequel nous avons travaillé est donc particulièrement utile dans le but de préciser à tout nouvel étudiant en SEP les prérequis de la formation, la base commune de connaissances indispensable au bon suivi du Master.
+[Page M1](M1.qmd){.btn .btn-primary}
+:::
+
+::: {.g-col-12 .g-col-md-4 .carte}
+### J'entre en M2
+Les modules du M2, communs aux deux parcours.
+
+[Page M2](M2.qmd){.btn .btn-primary}
+:::
+
+::: {.g-col-12 .g-col-md-4 .carte}
+### J'installe mes logiciels
+R, Python, SAS, Excel, Git, etc... : à quoi ils servent et comment les installer.
+
+[Page Logiciels](Logiciels.qmd){.btn .btn-primary}
+:::
+
+:::
+
+## Comment sont organisées les pages ?
+
+Chaque module suit le même plan :
+
+1. **Prérequis** : ce qu'il faut savoir avant le premier cours.
+2. **Ce qu'on va voir** : le contenu du cours.
+3. **Exercices** : cherchez d'abord, puis cliquez pour afficher la correction.
+4. **Quiz** : pour vérifier que vous êtes prêt.
+
+
+Les anciennes versions restent consultables dans les [Archives](Archives/index.qmd).

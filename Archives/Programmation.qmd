@@ -10,7 +10,7 @@ Dans cette partie vous devrez apprendre de manière autonome, mais ne vous inqui
 
 **Python** est l'un des langages de programmation les plus utilisés. Apprendre à coder avec Python est une **compétence très recherchée** dans le monde de la Data science !
 
-![](images/python.png){fig-align="center" width="157"}
+![](../images/python.png){fig-align="center" width="157"}
 
 [Installation de Python](https://www.python.org/downloads/)
 
@@ -20,7 +20,7 @@ Dans cette partie vous devrez apprendre de manière autonome, mais ne vous inqui
 
 Dans le domaine de l\'**analyse statistique**, R est un des **langages de programmation** les plus utilisés et en même temps l\'un des langages les plus **simples** à apprendre ! Il est particulièrement **puissant** pour **l\'analyse et la visualisation des données.**
 
-![](images/r.png){fig-align="center" width="192"}
+![](../images/r.png){fig-align="center" width="192"}
 
 [Installation de R](https://cran.r-project.org/)
 
@@ -28,7 +28,7 @@ Dans le domaine de l\'**analyse statistique**, R est un des **langages de progra
 
 ### SAS
 
-![](images/sas-01.png){fig-align="center" width="177"}
+![](../images/sas-01.png){fig-align="center" width="177"}
 
 [Créer un compte chez SAS](https://support.sas.com/en/support-home.html), en utilisant votre adresse e-mail universitaire.
 
@@ -60,7 +60,7 @@ Une autre alternative est d'utiliser [SAS Studio](https://welcome.oda.sas.com/).
 
 ### SQL
 
-![](images/sql.png){fig-align="center" width="111"}
+![](../images/sql.png){fig-align="center" width="111"}
 
 [Pour se familiariser avec SQL](https://www.codecademy.com/learn/learn-sql)
 

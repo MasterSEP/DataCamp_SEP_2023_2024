@@ -1,0 +1,117 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap');
+
+$body-bg: #FFFFFF;
+$body-color: #1C2230;
+$primary: #1E3A6E;
+$link-color: #1E3A6E;
+$font-family-sans-serif: "Source Sans 3", system-ui, sans-serif;
+$headings-font-family: "Manrope", system-ui, sans-serif;
+$headings-color: #1C2230;
+$navbar-bg: #FFFFFF;
+$navbar-fg: #1C2230;
+$navbar-hl: #1E3A6E;
+$footer-bg: #F5F7FF;
+$footer-fg: #4B5563;
+
+/*-- scss:rules --*/
+
+/* Un bleu par page : foncé (bandeau, texte), moyen (traits), clair (étiquettes), fond */
+body                { --fonce: #1E3A6E; --c: #2B4C8C; --clair: #E3E9F4; --fond: #F7F9FC; }
+body.page-m1        { --fonce: #1A4FA8; --c: #2563C9; --clair: #E1EBFA; --fond: #F5F9FE; }
+body.page-m2        { --fonce: #2E3A8C; --c: #3A47A8; --clair: #E6E8F7; --fond: #F7F7FD; }
+body.page-logiciels { --fonce: #165A77; --c: #1D6E91; --clair: #DDEEF4; --fond: #F4FAFC; }
+
+/* Fond de page légèrement teinté */
+body { background: var(--fond); }
+
+/* Menu */
+.navbar { border-bottom: 3px solid var(--c); }
+.navbar-title { font-weight: 800; color: var(--fonce) !important; }
+.navbar .nav-link { position: relative; }
+.navbar .nav-link::after {
+  content: ""; position: absolute; left: .5rem; bottom: 2px;
+  width: 0; height: 2px; background: var(--c); transition: width .3s ease;
+}
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after { width: calc(100% - 1rem); }
+
+/* Liens */
+main a { color: var(--fonce); }
+
+/* Bandeau de titre */
+#title-block-header {
+  background: var(--fonce);
+  border-radius: 18px;
+  padding: 2.6rem 2rem;
+  margin-bottom: 2rem;
+  animation: bandeau .8s ease both;
+}
+#title-block-header .title { font-weight: 800; color: #FFFFFF; }
+#title-block-header .subtitle,
+#title-block-header .description { color: rgba(255, 255, 255, .85); }
+@keyframes bandeau { from { opacity: 0; transform: translateY(-12px); } }
+
+/* Grandes parties */
+main section.level1 > h1 {
+  margin-top: 3.5rem; padding-bottom: .4rem; font-weight: 800;
+  color: var(--fonce); border-bottom: 3px solid var(--c);
+}
+
+/* Modules */
+main section.level2 > h2 {
+  margin-top: 2.5rem; padding: .8rem 1.1rem; font-weight: 800;
+  background: #FFFFFF;
+  border-left: 5px solid var(--c); border-radius: 0 12px 12px 0;
+  box-shadow: 0 1px 0 rgba(28, 34, 48, .04);
+}
+
+/* Ligne « Semestre… » sous le module, en étiquette */
+main section.level2 > p:first-of-type > em:only-child {
+  display: inline-block; font-style: normal; font-size: .85rem; font-weight: 600;
+  padding: .15rem .8rem; border-radius: 999px;
+  background: var(--clair); color: var(--fonce);
+}
+
+/* Rubriques : Prérequis, Ce qu'on va voir, Exercices, Quiz */
+main section.level3 > h3 {
+  display: inline-block; font-size: .8rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .1em;
+  color: var(--fonce); background: var(--clair);
+  padding: .3rem .85rem; border-radius: 999px; margin-top: 1.4rem;
+}
+
+/* Accueil : les 3 cartes côte à côte */
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1rem;
+}
+.grid > div {
+  grid-column: auto !important;
+  background: #FFFFFF; border: 1px solid #E6E8EF; border-top: 4px solid var(--c);
+  border-radius: 14px; padding: 1.3rem; transition: transform .3s ease, box-shadow .3s ease;
+}
+.grid > div:nth-child(1) { --fonce: #1A4FA8; --c: #2563C9; --clair: #E1EBFA; }
+.grid > div:nth-child(2) { --fonce: #2E3A8C; --c: #3A47A8; --clair: #E6E8F7; }
+.grid > div:nth-child(3) { --fonce: #165A77; --c: #1D6E91; --clair: #DDEEF4; }
+.grid > div:hover { transform: translateY(-6px); box-shadow: 0 14px 28px rgba(28, 34, 48, .10); }
+.grid > div h3 { font-weight: 800; font-size: 1.15rem; color: #1C2230; }
+.grid > div .btn-primary {
+  background: var(--clair); color: var(--fonce); border: none; border-radius: 999px;
+  font-weight: 700; padding: .45rem 1.2rem; transition: background-color .3s, color .3s;
+}
+.grid > div .btn-primary:hover { background: var(--c); color: #FFFFFF; }
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr !important; }
+}
+
+/* Encadrés */
+.callout { border-radius: 12px; }
+
+/* Apparition au défilement */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal, #title-block-header { opacity: 1; transform: none; transition: none; animation: none; }
+}

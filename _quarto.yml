@@ -1,33 +1,32 @@
 project:
-  type : website
-  output-dir : docs
+  type: website
+  output-dir: docs
 
-website: 
-  search: true 
-  title: "SEP Guide"
-  reader-mode: true 
-  
+website:
+  title: "Data Camp SEP 2026-2027"
+  search: true
   navbar:
     left:
       - text: "Accueil"
-        file: "index.qmd"
-      - text: "M1 SEP"
-        file: "M1SEP.qmd"
-      - text: "M2 SEP"
-        file: "M2SEP.qmd"
-      - text: "Exercices"
-        file: "Exercices.qmd"
-      - text: "Quizz"
-        file: "Quizz.qmd"
+        file: index.qmd
+      - text: "M1"
+        file: M1.qmd
+      - text: "M2"
+        file: M2.qmd
       - text: "Logiciels"
-        file: "LOGICIELS.qmd"
-        
+        file: Logiciels.qmd
+    right:
+      - text: "Archives"
+        file: Archives/index.qmd
+
 format:
   html:
-    toc: true 
-    page-layout: full 
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
-  pdf:
-    include-in-header: header.tex
-
+    include-after-body: animations.html
+    toc: true
+    toc-depth: 3
+    toc-title: "Sur cette page"
+    code-copy: true
+    smooth-scroll: true
+    lang: fr
